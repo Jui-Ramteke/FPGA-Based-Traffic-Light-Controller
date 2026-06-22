@@ -93,3 +93,23 @@ You can run the simulation locally using standard open-source VLSI tools:
 * Successfully implemented clock domain crossing techniques (synchronizers) to handle unpredictable real-world inputs.
 * Bridged the gap between hardware description and interactive web-based visualization.
 * Gained practical experience with physical constraints mapping and synthesis utilizing Yosys and Vivado workflows.
+
+---
+
+# 👩‍💻 Author
+
+### Jui Ramteke
+
+Linkedin:
+
+https://www.linkedin.com/in/jui-ramteke/
+
+
+Instagram:
+
+https://www.instagram.com/jui_ramteke_/
+
+
+---
+
+## ⭐ If you found this project useful, please give it a star on GitHub.
