@@ -1,0 +1,6 @@
+{
+  "name": "FPGA Traffic Light Controller",
+  "description": "An interactive, high-fidelity simulator, HDL designer, and verification platform for a parameterizable FPGA-Based Traffic Light Controller with FSM timing, vehicle sensing, emergency preemption, and night blinking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
